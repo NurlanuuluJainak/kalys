@@ -1,6 +1,9 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import './Contact.css';
+import img13 from '../assets/images/WhatsApp Image 2026-03-26 at 22.27.02 (2).jpeg';
+import img14 from '../assets/images/WhatsApp Image 2026-03-26 at 22.27.03.jpeg';
+import img15 from '../assets/images/WhatsApp Image 2026-03-26 at 22.27.03 (1).jpeg';
 
 function Contact() {
   const [formData, setFormData] = useState({
@@ -32,8 +35,8 @@ function Contact() {
     {
       icon: '📞',
       label: 'Телефон',
-      value: '+996 (500) 123-456',
-      link: 'tel:+996500123456'
+      value: '+996 (500) 819-093',
+      link: 'tel:+996500819093'
     },
     {
       icon: '✉️',
@@ -68,11 +71,7 @@ function Contact() {
     },
   ];
 
-  const mapImages = [
-    'https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?w=800&q=80',
-    'https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?w=800&q=80',
-    'https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80',
-  ];
+  const mapImages = [img13, img14, img15];
 
   return (
     <div className="contact-page">

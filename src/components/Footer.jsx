@@ -83,7 +83,7 @@ function Footer() {
                   <span className="contact-icon">📞</span>
                   <div className="contact-info">
                     <span className="contact-label">Телефон</span>
-                    <a href="tel:+996500123456" className="contact-value">+996 (500) 123-456</a>
+                    <a href="tel:+996500819093" className="contact-value">+996 (500) 819-093</a>
                   </div>
                 </div>
                 <div className="contact-row">

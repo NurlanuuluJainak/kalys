@@ -49,8 +49,8 @@ function Header() {
 
         {/* Right Side */}
         <div className="header-right">
-          <a href="tel:+996500123456" className="phone">
-            <span>+996 (500) 123-456</span>
+          <a href="tel:+996500819093" className="phone">
+            <span>+996 (500) 819-093</span>
           </a>
           <Link to="/accommodation" className="btn-book">
             Забронировать
@@ -80,8 +80,8 @@ function Header() {
             {link.label}
           </Link>
         ))}
-        <a href="tel:+996500123456" className="mobile-phone">
-          📞 +996 (500) 123-456
+        <a href="tel:+996500819093" className="mobile-phone">
+          📞 +996 (500) 819-093
         </a>
       </div>
     </header>

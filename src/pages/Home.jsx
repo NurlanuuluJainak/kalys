@@ -1,6 +1,18 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import './Home.css';
+import img1 from '../assets/images/WhatsApp Image 2026-03-26 at 22.26.55.jpeg';
+import img2 from '../assets/images/WhatsApp Image 2026-03-26 at 22.26.57.jpeg';
+import img3 from '../assets/images/WhatsApp Image 2026-03-26 at 22.26.58.jpeg';
+import img4 from '../assets/images/WhatsApp Image 2026-03-26 at 22.26.59.jpeg';
+import img5 from '../assets/images/WhatsApp Image 2026-03-26 at 22.27.00.jpeg';
+import img6 from '../assets/images/WhatsApp Image 2026-03-26 at 22.27.00 (1).jpeg';
+import img7 from '../assets/images/WhatsApp Image 2026-03-26 at 22.27.00 (2).jpeg';
+import img8 from '../assets/images/WhatsApp Image 2026-03-26 at 22.27.01.jpeg';
+import img9 from '../assets/images/WhatsApp Image 2026-03-26 at 22.27.01 (1).jpeg';
+import img10 from '../assets/images/WhatsApp Image 2026-03-26 at 22.27.01 (2).jpeg';
+import img11 from '../assets/images/WhatsApp Image 2026-03-26 at 22.27.02.jpeg';
+import img12 from '../assets/images/WhatsApp Image 2026-03-26 at 22.27.02 (1).jpeg';
 
 function Home() {
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -12,11 +24,7 @@ function Home() {
     return () => clearInterval(timer);
   }, []);
 
-  const heroSlides = [
-    'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1920&q=80',
-    'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=80',
-    'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1920&q=80',
-  ];
+  const heroSlides = [img1, img2, img3];
 
   const advantages = [
     {
@@ -65,12 +73,12 @@ function Home() {
   ];
 
   const galleryImages = [
-    { id: 1, large: true, image: 'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=80', emoji: '🏡', label: 'A-Frame Дома' },
-    { id: 2, large: false, image: 'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800&q=80', emoji: '🌲', label: 'Природа' },
-    { id: 3, large: false, image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80', emoji: '🛋️', label: 'Интерьер' },
-    { id: 4, large: false, image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80', emoji: '🏖️', label: 'Пляж' },
-    { id: 5, large: false, image: 'https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800&q=80', emoji: '🔥', label: 'BBQ Зона' },
-    { id: 6, large: false, image: 'https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800&q=80', emoji: '🎠', label: 'Детям' },
+    { id: 1, large: true, image: img4, emoji: '🏡', label: 'A-Frame Дома' },
+    { id: 2, large: false, image: img5, emoji: '🌲', label: 'Природа' },
+    { id: 3, large: false, image: img6, emoji: '🛋️', label: 'Интерьер' },
+    { id: 4, large: false, image: img7, emoji: '🏖️', label: 'Пляж' },
+    { id: 5, large: false, image: img8, emoji: '🔥', label: 'BBQ Зона' },
+    { id: 6, large: false, image: img9, emoji: '🎠', label: 'Детям' },
   ];
 
   return (
@@ -183,14 +191,14 @@ function Home() {
             <div className="about-images">
               <div className="about-image-collage">
                 <div className="about-image-card">
-                  <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80" alt="A-Frame дом" />
+                  <img src={img10} alt="A-Frame дом" />
                   <div className="about-image-badge">Лучший выбор</div>
                 </div>
                 <div className="about-image-card">
-                  <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=400&q=80" alt="Интерьер" />
+                  <img src={img11} alt="Интерьер" />
                 </div>
                 <div className="about-image-card">
-                  <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=80" alt="Вид на озеро" />
+                  <img src={img12} alt="Вид на озеро" />
                 </div>
               </div>
             </div>
@@ -301,8 +309,8 @@ function Home() {
               <Link to="/accommodation" className="btn btn-accent btn-lg btn-glow">
                 Выбрать дом →
               </Link>
-              <a href="tel:+996500123456" className="btn btn-outline-light btn-lg">
-                📞 +996 (500) 123-456
+              <a href="tel:+996500819093" className="btn btn-outline-light btn-lg">
+                📞 +996 (500) 819-093
               </a>
             </div>
           </div>
